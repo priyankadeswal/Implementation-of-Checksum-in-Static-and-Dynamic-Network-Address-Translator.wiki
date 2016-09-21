@@ -5,7 +5,8 @@
 ###Week 1 (September 15 - 21, 2016)
 
 - Created github account and learnt to set up github repository.
-
 - Consulted the course instructor to get started with the project.
-
-- We collected the code implemented by our seniors.
+- Collected the code implemented by our seniors.
+- Installed, initialised and configured git in the local machines.
+- Updated the local repository with ns-3 source code.
+- Synchronised the remote github repository with the local repository.
