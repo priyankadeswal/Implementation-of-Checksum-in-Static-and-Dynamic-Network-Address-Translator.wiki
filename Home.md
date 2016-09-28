@@ -14,4 +14,5 @@
 ###Week 2 (September 22 - 28, 2016)
 
 - Manually ported the code implemented by seniors in ns-3.24.1.
-- Ran the examples of Internet folder.
+- Ran the NAT examples created by the seniors.
+- Started reading the codes of the examples first.cc and second.cc.
