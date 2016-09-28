@@ -11,7 +11,7 @@
 - Updated the local repository with ns-3 source code.
 - Synchronised the remote github repository with the local repository.
 
-###WEEK 2 (SEPTEMBER 22 - 28, 2016)
+###Week 2 (September 22 - 28, 2016)
 
 - Manually ported the code implemented by seniors in ns-3.24.1.
 - Ran the examples of Internet folder.
