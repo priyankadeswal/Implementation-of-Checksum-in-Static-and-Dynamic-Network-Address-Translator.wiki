@@ -29,3 +29,13 @@
 - Demonstration of Dynamic NAT in the example:
   - Once a node is configured as NAT node using Ipv4NatHelperClass and the NAT interfaces are defined, a pool of IP addresses and port range are defined.
   - Dynamic rules are added which specify the private IP addresses to be mapped to the pool of public IP addresses and ports. 
+
+###Week 3 (September 6 - October 12, 2016)
+
+- Read about various hooks available in Netfilter. 
+  - Those are NF_IP_PRE_ROUTING, NF_IP_FORWARD, NF_IP_POST_ROUTING, NF_IP_LOCAL_IN, NF_IP_LOCAL_OUT.
+- We will be implementing checksum in NF_IP_PRE_ROUTING and NF_IP_POST_ROUTING.
+  - In NF_IP_PRE_ROUTING the destination public IP is been replaced by destination private IP.
+  - In NF_IP_POST_ROUTING the source private IP is been replaced by source public IP.
+- Tried understanding the examples ipv4-nat.cc and ipv4-l3-protocol.cc
+  - Read the functions DoNatPreRouting and DoNatPostRouting.  
