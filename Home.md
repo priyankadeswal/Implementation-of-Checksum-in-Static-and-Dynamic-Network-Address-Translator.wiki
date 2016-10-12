@@ -30,7 +30,7 @@
   - Once a node is configured as NAT node using Ipv4NatHelperClass and the NAT interfaces are defined, a pool of IP addresses and port range are defined.
   - Dynamic rules are added which specify the private IP addresses to be mapped to the pool of public IP addresses and ports. 
 
-###Week 3 (September 6 - October 12, 2016)
+### Week 4 (October 6 - 12, 2016)
 
 - Read about various hooks available in Netfilter. 
   - Those are NF_IP_PRE_ROUTING, NF_IP_FORWARD, NF_IP_POST_ROUTING, NF_IP_LOCAL_IN, NF_IP_LOCAL_OUT.
