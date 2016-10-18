@@ -39,3 +39,14 @@
   - In NF_IP_POST_ROUTING the source private IP is been replaced by source public IP.
 - Tried understanding the examples ipv4-nat.cc and ipv4-l3-protocol.cc
   - Read the functions DoNatPreRouting and DoNatPostRouting.  
+
+### Week 4 (October 13 - 19, 2016)
+
+- In ipv4-header.cc the attribute m_checksum is calculated using the CalculateIpChecksum() in buffer.cc.This calculates the checksum as the one's compliment of the sum of 16-bit blocks of the header.
+- m_goodChecksum indicates whether the checksum is correct and it is set in the Deserealize() method of ipv4-header, which is called whenever header is removed. 
+- When the nat node modifies the header with the changed source/destination address, it calls the packet's AddHeader() method. This calls the Serialize() method of the header which would calculate the checksum if checksum is enabled. We tried to enable the checksum and see whether it is calculated correctly.
+- Installed wireshark to check the fields of the header.
+- Enabled checksum in static-nat example and generated .pcap file.
+  - After running static-nat example we noticed that packets were getting dropped due to BAD_CHECKSUM.
+  - We enabled logging and could see that packets were getting dropped before the address was modified in the header.
+  - We are currently trying to figure out the reason behind packets getting dropped before modification itself.
