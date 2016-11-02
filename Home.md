@@ -57,3 +57,10 @@
 - Enabled checksum for IpHeader and UdpHeader whenever they were modified in DoNatPreRouting() and DoNatPostRouting().
 - Verified using wireshark that the checksum is modified and was calculated correctly by running the examples and generating pcap files.
 - Pushed the code to the github repository for review.
+
+### Week 7 (October 27 - November 2, 2016)
+
+- Implemented TCP example for NAT.
+- Enabled checksum for TCP Header but identified that the SYN packets are getting dropped.
+- Observed that the packet dropping is in the receive method of ipv4-l3-protocol.cc due to bad checksum.
+- Trying to identify the methods which are called before this, which may be resetting the header while adding and removing the header.
