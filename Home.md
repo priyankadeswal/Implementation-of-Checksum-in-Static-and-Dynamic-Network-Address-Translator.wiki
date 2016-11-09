@@ -62,5 +62,12 @@
 
 - Implemented TCP example for NAT.
 - Enabled checksum for TCP Header but identified that the SYN packets are getting dropped.
-- Observed that the packet dropping is in the receive method of ipv4-l3-protocol.cc due to bad checksum.
+- Observed that the packet dropping is in the receive method of ipv4-l3-protocol.cc due to bad IP checksum.
 - Trying to identify the methods which are called before this, which may be resetting the header while adding and removing the header.
+
+
+### Week 7 (October 3 - November 9, 2016)
+
+- Identified the methods which were involved in removing and adding header from the file ipv4-netfilter.cc.
+- Enabled checksum while calling the RemoveHeader() and AddHeader() and we found that packets were reaching the destination correctly.
+- Verified using wireshark that the checksums were changing after the application of NAT and were correct.
