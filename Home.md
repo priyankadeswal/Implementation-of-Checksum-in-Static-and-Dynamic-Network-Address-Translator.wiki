@@ -66,8 +66,14 @@
 - Trying to identify the methods which are called before this, which may be resetting the header while adding and removing the header.
 
 
-### Week 7 (October 3 - November 9, 2016)
+### Week 8 (October 3 - November 9, 2016)
 
 - Identified the methods which were involved in removing and adding header from the file ipv4-netfilter.cc.
 - Enabled checksum while calling the RemoveHeader() and AddHeader() and we found that packets were reaching the destination correctly.
 - Verified using wireshark that the checksums were changing after the application of NAT and were correct.
+
+
+### Week 9 (October 10 - November 16, 2016)
+
+- Optimized the code by removing redundant code.
+- Pushed the code in github.
