@@ -72,8 +72,50 @@
 - Enabled checksum while calling the RemoveHeader() and AddHeader() and we found that packets were reaching the destination correctly.
 - Verified using wireshark that the checksums were changing after the application of NAT and were correct.
 
-
 ### Week 9 (October 10 - November 16, 2016)
 
 - Optimized the code by removing redundant code.
 - Pushed the code in github.
+- Successfully completed our project.
+
+## Summary
+
+Successfully completed the implementation of checksum in Static and Dynamic NAT in ns-3.
+
+### List of files modified:
+
+-`src/internet/model/ipv4.h`
+-`src/internet/helper/internet-stack-helper.cc`
+-`src/internet/model/ipv4-l3-protocol.h`
+-`src/internet/model/ipv4-l3-protocol.cc`
+-`src/internet/wscript`
+
+### List of files newly added:
+
+-`src/internet/model/icmpv4-conntrack-l4-protocol.cc`
+-`src/internet/model/icmpv4-conntrack-l4-protocol.h`
+-`src/internet/model/ip-conntrack-info.cc`
+-`src/internet/model/ip-conntrack-info.h`
+-`src/internet/model/ipv4-conntrack-l3-protocol.cc`
+-`src/internet/model/ipv4-conntrack-l3-protocol.h`
+-`src/internet/model/ipv4-netfilter.cc`
+-`src/internet/model/ipv4-netfilter.h`
+-`src/internet/model/ipv4-netfilter-hook.cc`
+-`src/internet/model/ipv4-netfilter-hook.h`
+-`src/internet/model/netfilter-callback-chain.cc`
+-`src/internet/model/netfilter-callback-chain.h`
+-`src/internet/model/netfilter-conntrack-l3-ipv4.h`
+-`src/internet/model/netfilter-conntrack-l3-protocol.h`
+-`src/internet/model/netfilter-conntrack-l4-protocol.h`
+-`src/internet/model/netfilter-conntrack-tuple.cc`
+-`src/internet/model/netfilter-conntrack-tuple.h`
+-`src/internet/model/netfilter-tuple-hash.h`
+-`src/internet/model/tcp-conntrack-l4-protocol.cc`
+-`src/internet/model/tcp-conntrack-l4-protocol.h`
+-`src/internet/model/udp-conntrack-l4-protocol.cc`
+-`src/internet/model/udp-conntrack-l4-protocol.h`
+-`src/internet/model/ipv4-nat.h`
+-`src/internet/model/ipv4-nat.cc`
+-`src/internet/helper/ipv4-nat-helper.h`
+-`src/internet/helper/ipv4-nat-helper.cc`
+-`src/internet/model/sgi-hashmap.h`
